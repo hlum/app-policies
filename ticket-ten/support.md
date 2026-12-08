@@ -15,4 +15,4 @@
 - **How do I stop the reminder?** Settings > Daily reminder off.
 
 ## お問い合わせ / Contact
-（lead: 共通サポートページの連絡先を入れる / use the shared contact from the other apps' support pages）
+[hlum.github.io/app-policies/support.html](../support.html)
