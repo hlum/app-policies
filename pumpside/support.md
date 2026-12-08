@@ -24,4 +24,4 @@ Contact: [hlum.github.io/app-policies/support.html](../support.html)
 
 **データを書き出すには？** 「ガレージ → CSVで書き出す」。書き出しは無料です。
 
-お問い合わせ: <サポート用メールアドレス>
+お問い合わせ: [hlum.github.io/app-policies/support.html](../support.html)

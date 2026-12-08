@@ -20,7 +20,7 @@ Pumpside Pro is bought through Apple's In-App Purchase. We receive no payment de
 Pumpside is not directed to children.
 
 ## Contact
-<support email from the lead's config>
+[hlum.github.io/app-policies/support.html](../support.html)
 
 ---
 # プライバシーポリシー（日本語）
@@ -41,4 +41,4 @@ Pumpside is not directed to children.
 Pumpside ProはAppleのApp内課金で購入します。開発者が支払い情報を受け取ることはありません。
 
 ## お問い合わせ
-<サポート用メールアドレス>
+[hlum.github.io/app-policies/support.html](../support.html)
