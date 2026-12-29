@@ -1,7 +1,7 @@
-# プライバシーポリシー（証明写真ジャスト）
+# プライバシーポリシー（かおわく証明写真）
 最終更新日: 2026年12月29日
 
-**写真と測定結果について.** 証明写真ジャスト（以下「本アプリ」）は、撮影、サイズの測定、プリント用シートの作成をすべてお使いの端末の中で行います。写真と測定結果（目・あご・頭の上の位置、傾きなど）は端末の外に送信されず、開発者が見ることはできません。アカウント登録もありません。保存した写真は本アプリの中にだけ保存され、本アプリで削除すると測定結果も一緒に消えます。顔の測定結果を個人の識別に使うことはありません。
+**写真と測定結果について.** かおわく証明写真（以下「本アプリ」）は、撮影、サイズの測定、プリント用シートの作成をすべてお使いの端末の中で行います。写真と測定結果（目・あご・頭の上の位置、傾きなど）は端末の外に送信されず、開発者が見ることはできません。アカウント登録もありません。保存した写真は本アプリの中にだけ保存され、本アプリで削除すると測定結果も一緒に消えます。顔の測定結果を個人の識別に使うことはありません。
 
 **権限について.** カメラは撮影のため、「写真に追加」は作ったシートを写真ライブラリに保存するためだけに使います。手持ちの写真をチェックするときは、iOSの写真ピッカーで選んだ1枚だけを読み込みます。期限のお知らせ（Pro）は端末内でのみ予約されます。
 
@@ -13,7 +13,7 @@
 
 ---
 
-# Privacy Policy (Passport Photo Maker - ID Fit)
+# Privacy Policy (Passport Photo Maker - Kaowaku)
 Last updated: December 29, 2026
 
 **Photos and measurements.** The app takes ID photos, measures them and builds print sheets entirely on your device. Photos and measurements (positions of the eyes, chin and top of the head, tilt) are never sent anywhere; the developer cannot see them. There is no account. Saved photos are kept inside the app only; deleting a photo in the app deletes its measurements too. Face measurements are never used to identify a person.

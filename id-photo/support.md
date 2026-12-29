@@ -1,4 +1,4 @@
-# サポート（証明写真ジャスト）
+# サポート（かおわく証明写真）
 
 **よくあるご質問**
 - **コンビニでプリントしたら少し大きくなりました。** お店のL判プリントはフチなしのため少し拡大されます。シートの黒い線を定規で測り、出力画面の「線が50 mmでなかった場合」に測った長さを入力して、もう一度プリントしてください。
@@ -11,7 +11,7 @@
 
 ---
 
-# Support (Passport Photo Maker - ID Fit)
+# Support (Passport Photo Maker - Kaowaku)
 
 - **My store print came out slightly larger.** Borderless store prints are enlarged a little. Measure the black bar on the sheet, type what you measured under "The bar was not 50 mm?" on the output screen, and print again.
 - **Will my photo be accepted?** The app checks the photo against the published size rules; the office you apply to makes the final decision. Each document shows its official source.
