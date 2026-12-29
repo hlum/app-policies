@@ -7,6 +7,9 @@
 - **読み取った金額や日付が違います。**
   - 読み取った値は「未確認」の提案です。紙の領収書と見比べて、違うところを直してから「確認」を押してください。
   - 確認するまで合計には入りません。
+- **うまく読み取れません。**
+  - 領収書は1枚ずつ、後ろにほかの領収書が写らないように撮影してください。
+  - 読み取った値は、確認するまで合計に入りません。違うところは直してから「確認」を押してください。
 - **確認した領収書を直したい / 削除したい。**
   - 「レシート」の一覧から領収書を開くと、直したり削除したりできます。
   - 一覧で左にスワイプして削除した直後は「削除を取り消す」で戻せます。
@@ -47,6 +50,9 @@ Photograph your medical receipts and add them up per family member and per clini
 - **The amount or date it read is wrong.**
   - Read values are unconfirmed proposals. Check them against the paper, fix what differs, then tap Confirm.
   - Nothing counts until you confirm it.
+- **It doesn't read my receipt well.**
+  - Photograph one receipt at a time, with no other receipt behind it.
+  - Nothing counts until you confirm it: fix what differs, then tap Confirm.
 - **I want to fix or delete a confirmed receipt.**
   - Open it from the Receipts list to edit or delete it.
   - Right after a swipe-to-delete, "Undo Delete" brings it back.
